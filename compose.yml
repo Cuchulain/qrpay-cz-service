@@ -1,0 +1,8 @@
+services:
+  qrpay:
+    image: ghcr.io/cuchulain/qrpay-cz-service:main
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: "8080"
+    restart: unless-stopped
